@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm Shubham Chaudhary👋
 
-<!--
-**DataWithShubham/DataWithShubham** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📊 Aspiring Data Analyst with hands-on experience in:
+- Excel Dashboards & Data Cleaning
+- SQL for Data Analysis
+- Power BI Visualization
+- Python for Forecasting & Analysis
 
-Here are some ideas to get you started:
+### 🔍 Featured Projects
+- 🍕 Pizza Sales Excel Dashboard
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Tools & Skills
+Excel | SQL | Power BI | Python 
+
+📫 Connect with me:
+- LinkedIn: www.linkedin.com/in/shubham-chaudhary-a6a670198
+  
